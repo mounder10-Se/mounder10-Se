@@ -1,6 +1,6 @@
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Bonjour+!+;Je+suis+Moundir+SEMROUNE...;Étudiant+en+Data+Science+%26+IA;&center=true&size=30">
+    <img src="https://readme-typing-svg.herokuapp.com/?lines=Bonjour+!+;C'est+Moundir+SEMROUNE...;Étudiant+en+Data+Science+%26+IA;&center=true&size=30">
   </a>
 </h1>
 
