@@ -1,8 +1,13 @@
+
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Bonjour+!;Je+suis+Moundir+SEMROUNE;Étudiant+en+Master+Data+Science+%26+IA;Passionné+par+les+réseaux+et+les+systèmes&center=true&size=30">
+    <img
+      src="https://readme-typing-svg.herokuapp.com/?lines=Bonjour+!;Je+suis+Moundir+SEMROUNE;Étudiant+en+Master+Data+Science+%26+IA;Passionné+par+les+réseaux;Et+les+systèmes&center=true&vCenter=true&width=1000&height=60&size=25&pause=1000"
+      alt="Typing SVG"
+    />
   </a>
 </h1>
+
 
 <h5 align="center">
   <code><a href="https://www.linkedin.com/in/moundir-semroune" title="Profil LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a></code>
